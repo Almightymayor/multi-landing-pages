@@ -3,82 +3,70 @@ import React from "react";
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-gray-50 text-gray-800 flex flex-col items-center justify-center p-8 font-sans">
+    <div className="min-h-screen bg-gray-900 text-white flex flex-col items-center justify-center p-6">
       
-      {/* Header and Introduction */}
-      <header className="text-center mb-16 max-w-4xl">
-        <h1 className="text-6xl font-extrabold mb-4 text-gray-900">
-          Professional Frontend Portfolio 💼
+      {/* Header and Title */}
+      <header className="text-center mb-12 max-w-3xl">
+        <h1 className="text-5xl md:text-6xl font-extrabold mb-4 text-transparent bg-clip-text bg-gradient-to-r from-teal-400 to-indigo-500">
+          React & Tailwind Demo Showcase 🚀
         </h1>
-        <p className="text-xl text-gray-600">
-          A curated collection of modern, responsive, and industry-relevant web UI components built with **React** and **Tailwind CSS**.
+        <p className="text-xl text-gray-400">
+          A collection of modern, responsive, and component-driven frontends built with React and Tailwind CSS.
         </p>
       </header>
 
-      {/* Demo Projects Showcase */}
-      <section className="w-full max-w-6xl">
-        <h2 className="text-3xl font-bold text-center text-gray-700 mb-10 border-b pb-4">
-          Project Demos
-        </h2>
+      {/* Demo Cards Section */}
+      <div className="grid gap-8 w-full max-w-5xl sm:grid-cols-2 lg:grid-cols-3">
         
-        <div className="grid gap-10 md:grid-cols-3">
-          
-          {/* 1. SaaS Landing Page Demo */}
-          <a 
-            href="/saas" 
-            className="group block p-8 bg-white rounded-xl shadow-lg border border-gray-200 transition duration-300 hover:shadow-2xl hover:border-indigo-500"
-          >
-            <div className="text-4xl mb-4 text-indigo-600">🚀</div>
-            <h3 className="text-2xl font-bold mb-2 text-gray-900 group-hover:text-indigo-600">
-              High-Conversion SaaS Landing Page
-            </h3>
-            <p className="text-gray-500 mb-4">
-              A comprehensive single-page application demonstrating best practices for product positioning, features showcase, and tiered pricing structures. (Theme: **SaaSly**)
-            </p>
-            <span className="text-indigo-600 font-semibold flex items-center">
-              Explore Demo →
-            </span>
-          </a>
+        {/* 1. SaaS Landing Page Demo */}
+        <a 
+          href="/saas" 
+          className="group block p-6 bg-gray-800 rounded-xl shadow-2xl transition duration-300 transform hover:scale-[1.03] hover:ring-4 hover:ring-indigo-500/50"
+        >
+          <div className="text-4xl mb-4">✨</div>
+          <h2 className="text-2xl font-bold mb-2 text-indigo-400">SaaS Landing Page</h2>
+          <p className="text-gray-400 mb-4">
+            A high-conversion landing page featuring a Hero, Features, and Pricing section. (Theme: SaaSly)
+          </p>
+          <span className="text-indigo-300 font-semibold flex items-center">
+            View Demo →
+          </span>
+        </a>
 
-          {/* 2. NFT Minting Dapp Demo */}
-          <a 
-            href="/nft" 
-            className="group block p-8 bg-white rounded-xl shadow-lg border border-gray-200 transition duration-300 hover:shadow-2xl hover:border-purple-500"
-          >
-            <div className="text-4xl mb-4 text-purple-600">⛓️</div>
-            <h3 className="text-2xl font-bold mb-2 text-gray-900 group-hover:text-purple-600">
-              Web3 Minting Interface (DApp UI)
-            </h3>
-            <p className="text-gray-500 mb-4">
-              An interactive user interface for cryptocurrency-based applications, including wallet connection and real-time supply/cost calculation. (Theme: **CrystalNFT**)
-            </p>
-            <span className="text-purple-600 font-semibold flex items-center">
-              Explore Demo →
-            </span>
-          </a>
+        {/* 2. NFT Minting Dapp Demo */}
+        <a 
+          href="/nft" 
+          className="group block p-6 bg-gray-800 rounded-xl shadow-2xl transition duration-300 transform hover:scale-[1.03] hover:ring-4 hover:ring-purple-500/50"
+        >
+          <div className="text-4xl mb-4">🔮</div>
+          <h2 className="text-2xl font-bold mb-2 text-purple-400">NFT Minting Interface</h2>
+          <p className="text-gray-400 mb-4">
+            A functional UI component for connecting a wallet, selecting quantity, and viewing supply stats. (Theme: CrystalNFT)
+          </p>
+          <span className="text-purple-300 font-semibold flex items-center">
+            View Demo →
+          </span>
+        </a>
 
-          {/* 3. Placeholder / Business Demo */}
-          <a 
-            href="/business" 
-            className="group block p-8 bg-white rounded-xl shadow-lg border border-gray-200 transition duration-300 hover:shadow-2xl hover:border-teal-500"
-          >
-            <div className="text-4xl mb-4 text-teal-600">🏢</div>
-            <h3 className="text-2xl font-bold mb-2 text-gray-900 group-hover:text-teal-600">
-              Standard Corporate Website Template
-            </h3>
-            <p className="text-gray-500 mb-4">
-              A scalable foundation for a traditional business or consulting website, focusing on clear information hierarchy and brand presentation.
-            </p>
-            <span className="text-teal-600 font-semibold flex items-center">
-              Explore Demo →
-            </span>
-          </a>
-        </div>
-      </section>
+        {/* 3. Placeholder / Business Demo (Original Link) */}
+        <a 
+          href="/business" 
+          className="group block p-6 bg-gray-800 rounded-xl shadow-2xl transition duration-300 transform hover:scale-[1.03] hover:ring-4 hover:ring-teal-500/50"
+        >
+          <div className="text-4xl mb-4">🏢</div>
+          <h2 className="text-2xl font-bold mb-2 text-teal-400">Standard Business Site</h2>
+          <p className="text-gray-400 mb-4">
+            A template for a traditional corporate or small business website.
+          </p>
+          <span className="text-teal-300 font-semibold flex items-center">
+            View Demo →
+          </span>
+        </a>
+      </div>
       
       {/* Footer */}
-      <footer className="mt-20 text-sm text-gray-500 border-t border-gray-200 pt-6">
-        &copy; 2025 Developer Portfolio. All Rights Reserved.
+      <footer className="mt-16 text-sm text-gray-500">
+        Portfolio by Daniel Moses | Frontend Development Showcase
       </footer>
     </div>
   );

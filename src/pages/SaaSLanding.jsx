@@ -203,7 +203,7 @@ export default function SaaSLanding() {
 
       {/* Footer */}
       <footer className="bg-gray-800 text-center p-6 text-sm text-gray-400 border-t border-indigo-600/50">
-        &copy; 2025 SaaSly. All rights reserved. Built with ❤️ by You.
+        &copy; 2025 SaaSly. All rights reserved. Built by Daniel Moses.
       </footer>
     </div>
   );
